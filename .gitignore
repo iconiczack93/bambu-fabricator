@@ -1,0 +1,14 @@
+work/
+outputs/
+.private/
+.venv/
+.env*
+__pycache__/
+*.log
+*.3mf
+*.stl
+*.gcode
+*.jpg
+*.jpeg
+*.pem
+*.key

@@ -1,0 +1,6 @@
+numpy>=1.26
+shapely>=2.0
+trimesh>=4.5
+mapbox-earcut>=1.0
+scipy>=1.10
+mcp==1.29.1
